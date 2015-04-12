@@ -1,2 +1,2 @@
-![Entity relationship diagram](http://postimg.org/image/xu4ba0lhp/)
+https://lh4.googleusercontent.com/oleRje97b5GDGkBbPJn1SDOaa5pBMQQyzRAVAg8-lm_7iQVf5TOdvDvouxCVCRMz9xp7qC33=w1342-h523
 
