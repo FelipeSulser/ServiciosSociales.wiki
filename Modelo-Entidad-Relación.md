@@ -1,2 +1,1 @@
-https://lh4.googleusercontent.com/oleRje97b5GDGkBbPJn1SDOaa5pBMQQyzRAVAg8-lm_7iQVf5TOdvDvouxCVCRMz9xp7qC33=w1342-h523
-
+https://lh3.googleusercontent.com/fh0HJQneHWwbdOjEzSK1oOLJNtV2eBxCHRLD7dBwQhMurJPE-y91Ws73QmiMfZ12lcGxnZMn=w1342-h547![](https://lh3.googleusercontent.com/fh0HJQneHWwbdOjEzSK1oOLJNtV2eBxCHRLD7dBwQhMurJPE-y91Ws73QmiMfZ12lcGxnZMn=w1342-h547)
